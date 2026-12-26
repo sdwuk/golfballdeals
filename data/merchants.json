@@ -135,6 +135,16 @@
         "status": "not_applied",
         "advertiserId": null
       }
+    },
+    {
+      "id": "snellgolf",
+      "name": "Snell Golf UK",
+      "domain": "snellgolf.uk",
+      "direct": {
+        "network": null,
+        "status": "not_applied",
+        "advertiserId": null
+      }
     }
   ]
 }
